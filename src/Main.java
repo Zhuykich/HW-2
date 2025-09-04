@@ -58,6 +58,6 @@ public class Main {
         System.out.println("Всего работников в компании — " + countEmploy + " человек");
         var hoursNew = (countEmploy + 94) * hoursPers;
         System.out.println("Если в компании работает " + (countEmploy + 94) + " человек, то всего " + hoursNew + " часов работы может быть поделено между сотрудниками");
-        System.out.println("Количество часов на одного работника: " + (hours / (countEmploy + 94)));
+        System.out.println("Количество часов на одного работника:  " + (hours / (countEmploy + 94)));
     }
 }
